@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>Контакты и FAQ - EcoFlora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="assets/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-['Inter'] antialiased bg-gray-50 flex flex-col min-h-screen m-0 p-0">
+  <div class="max-w-[1920px] w-full mx-auto flex flex-col flex-1 bg-white shadow-sm">
+    
+    <!-- Header -->
+    <header id="Header" data-label="Шапка сайта (Header)" class="flex flex-row items-center justify-between px-10 py-6 bg-emerald-500/10 border-b border-emerald-200/30 w-full shrink-0">
+      <div id="Logo_Container" data-label="Логотип" class="flex flex-row items-center gap-3">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#003300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span class="text-2xl font-bold text-brand-dark">EcoFlora</span>
+      </div>
+      <nav id="Main_Navigation" data-label="Главная навигация" class="flex flex-row items-center gap-10">
+        <a href="index.html" class="text-base font-medium text-brand-dark hover:text-brand">Главная</a>
+        <a href="catalog.html" class="text-base font-medium text-brand-dark hover:text-brand">Каталог</a>
+        <a href="care-guides.html" class="text-base font-medium text-brand-dark hover:text-brand">Уход</a>
+        <a href="contact-faq.html" class="text-base font-medium text-brand-dark hover:text-brand">FAQ</a>
+      </nav>
+      <div id="Header_Icons" data-label="Иконки профиля и корзины" class="flex flex-row items-center gap-6">
+        <a href="account-profile.html" class="flex flex-row items-center justify-center p-2 text-brand-dark hover:text-brand bg-transparent border-none cursor-pointer" aria-label="Профиль">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="flex flex-row items-center justify-center p-2 text-brand-dark hover:text-brand bg-transparent border-none cursor-pointer" aria-label="Корзина">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="Main_Content" data-label="Главный контент" class="flex flex-col flex-1 w-full gap-12 px-10 py-12">
+      
+      <!-- Contact Info Section -->
+      <section id="Contact_Info_Section" data-label="Контакты" class="flex flex-row items-center gap-12 p-12 bg-blue-500/5 border border-blue-200/30 rounded-xl w-full">
+        <div class="flex flex-col gap-8 w-1/2" id="Contact_Text_Block" data-label="Информация контактов">
+          <h1 class="text-4xl font-bold text-brand-dark">Свяжитесь с нами</h1>
+          <p class="text-xl text-brand-muted">Мы всегда рады помочь вам с выбором, проконсультировать по уходу и ответить на любые вопросы.</p>
+          
+          <div class="flex flex-col gap-6" id="Contact_Details_List" data-label="Список контактов">
+            <div class="flex flex-row items-center gap-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-brand-light text-brand-dark rounded-full">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-sm text-brand-muted font-medium">Телефон поддержки</span>
+                <strong class="text-lg text-brand-dark">8 (800) 123-45-67</strong>
+              </div>
+            </div>
+            
+            <div class="flex flex-row items-center gap-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-brand-light text-brand-dark rounded-full">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-sm text-brand-muted font-medium">Электронная почта</span>
+                <strong class="text-lg text-brand-dark">hello@ecoflora.ru</strong>
+              </div>
+            </div>
+            
+            <div class="flex flex-row items-center gap-4">
+              <div class="flex items-center justify-center w-12 h-12 bg-brand-light text-brand-dark rounded-full">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-sm text-brand-muted font-medium">Главный шоурум</span>
+                <strong class="text-lg text-brand-dark">г. Москва, ул. Цветочная, д. 15</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="w-1/2 flex flex-col" id="Contact_Map_Image" data-label="Карта">
+          <div class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-brand-gray">
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800" class="absolute inset-0 h-full w-full object-cover" alt="Карта проезда">
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section id="FAQ_Accordion_Section" data-label="Частые вопросы (FAQ)" class="flex flex-col gap-10 p-12 bg-blue-500/5 border border-blue-200/30 rounded-xl w-full">
+        <h2 class="text-3xl font-bold text-brand-dark text-center">Частые вопросы</h2>
+        <div class="flex flex-col gap-4 w-full max-w-4xl mx-auto" id="FAQ_List" data-label="Список вопросов">
+          
+          <!-- Item 1 -->
+          <div class="flex flex-col gap-4 p-6 bg-white border border-brand-gray rounded-xl" id="FAQ_Item_1" data-label="Вопрос 1">
+            <div class="flex flex-row justify-between items-center w-full">
+              <h3 class="text-xl font-semibold text-brand-dark">Как узнать, когда поливать растение?</h3>
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-light text-brand-dark">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <p class="text-base text-brand-muted">Проверьте верхний слой почвы на 2-3 см. Если земля сухая на ощупь — пора поливать. Не забывайте также ориентироваться на сезонность и рекомендации из наших памяток.</p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="flex flex-col gap-4 p-6 bg-white border border-brand-gray rounded-xl" id="FAQ_Item_2" data-label="Вопрос 2">
+            <div class="flex flex-row justify-between items-center w-full">
+              <h3 class="text-xl font-semibold text-brand-dark">Доставляете ли вы растения в зимний период?</h3>
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-light text-brand-dark">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <p class="text-base text-brand-muted">Да! В холодное время года мы используем специальную термоупаковку с утеплителями, чтобы ваше растение доехало в целости и сохранности без обморожений.</p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="flex flex-col gap-4 p-6 bg-white border border-brand-gray rounded-xl" id="FAQ_Item_3" data-label="Вопрос 3">
+            <div class="flex flex-row justify-between items-center w-full">
+              <h3 class="text-xl font-semibold text-brand-dark">Что делать, если растение пришло поврежденным?</h3>
+              <div class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-light text-brand-dark">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <p class="text-base text-brand-muted">Сделайте фотографии повреждений в день получения заказа и отправьте их на нашу почту. Мы оперативно заменим растение или вернем вам деньги.</p>
+          </div>
+
+        </div>
+      </section>
+      
+    </main>
+
+    <!-- Footer -->
+    <footer id="Footer" data-label="Подвал сайта (Footer)" class="flex flex-col gap-10 px-10 py-12 bg-purple-500/10 border-t border-purple-200/30 w-full shrink-0">
+      <div id="Footer_Top" data-label="Верхняя часть подвала" class="flex flex-row justify-between w-full">
+        <div id="Footer_Brand_Info" data-label="Бренд и описание" class="flex flex-col gap-4 w-[300px]">
+          <div class="flex flex-row items-center gap-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#003300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            <span class="text-2xl font-bold text-brand-dark">EcoFlora</span>
+          </div>
+          <p class="text-base text-brand-muted">Мы заботимся о том, чтобы каждое растение нашло свой дом и радовало вас каждый день.</p>
+        </div>
+        <div id="Footer_Nav_Columns" data-label="Колонки навигации подвала" class="flex flex-row gap-16">
+          <div id="Footer_Col_1" data-label="Колонка 1" class="flex flex-col gap-5">
+            <h3 class="text-lg font-semibold text-brand-dark">Покупателям</h3>
+            <div class="flex flex-col gap-3">
+              <a href="catalog.html" class="text-base text-brand-muted hover:text-brand">Каталог</a>
+              <a href="payment.html" class="text-base text-brand-muted hover:text-brand">Оплата и доставка</a>
+            </div>
+          </div>
+          <div id="Footer_Col_2" data-label="Колонка 2" class="flex flex-col gap-5">
+            <h3 class="text-lg font-semibold text-brand-dark">Помощь</h3>
+            <div class="flex flex-col gap-3">
+              <a href="contact-faq.html" class="text-base text-brand-muted hover:text-brand">Контакты</a>
+              <a href="contact-faq.html" class="text-base text-brand-muted hover:text-brand">Частые вопросы</a>
+              <a href="care-guides.html" class="text-base text-brand-muted hover:text-brand">Памятки по уходу</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="Footer_Bottom" data-label="Нижняя часть подвала" class="flex flex-row justify-between items-center pt-8 border-t border-purple-200/50">
+        <span class="text-sm text-brand-muted">© 2026 EcoFlora. Все права защищены.</span>
+        <div class="flex flex-row gap-6">
+          <a href="privacy.html" class="text-sm text-brand-muted hover:text-brand">Политика конфиденциальности</a>
+          <a href="cookies.html" class="text-sm text-brand-muted hover:text-brand">Файлы cookie</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script defer src="assets/site.js"></script>
+</body>
+</html>
+<!-- 
+  Структура специально оптимизирована для импорта в Figma через html.to.design
+  • Все ключевые блоки имеют id и data-label
+  • Использован flex + gap вместо margin
+  • Desktop 1920px
+  • Header и Footer идентичны на всех страницах
+-->

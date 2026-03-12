@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>Подбор растения - EcoFlora</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="assets/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-['Inter'] antialiased bg-gray-50 flex flex-col min-h-screen m-0 p-0">
+  <div class="max-w-[1920px] w-full mx-auto flex flex-col flex-1 bg-white shadow-sm">
+    
+    <!-- Header -->
+    <header id="Header" data-label="Шапка сайта (Header)" class="flex flex-row items-center justify-between px-10 py-6 bg-emerald-500/10 border-b border-emerald-200/30 w-full shrink-0">
+      <div id="Logo_Container" data-label="Логотип" class="flex flex-row items-center gap-3">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#003300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span class="text-2xl font-bold text-brand-dark">EcoFlora</span>
+      </div>
+      <nav id="Main_Navigation" data-label="Главная навигация" class="flex flex-row items-center gap-10">
+        <a href="index.html" class="text-base font-medium text-brand-dark hover:text-brand">Главная</a>
+        <a href="catalog.html" class="text-base font-medium text-brand-dark hover:text-brand">Каталог</a>
+        <a href="care-guides.html" class="text-base font-medium text-brand-dark hover:text-brand">Уход</a>
+        <a href="contact-faq.html" class="text-base font-medium text-brand-dark hover:text-brand">FAQ</a>
+      </nav>
+      <div id="Header_Icons" data-label="Иконки профиля и корзины" class="flex flex-row items-center gap-6">
+        <a href="account-profile.html" class="flex flex-row items-center justify-center p-2 text-brand-dark hover:text-brand bg-transparent border-none cursor-pointer" aria-label="Профиль">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="cart.html" class="flex flex-row items-center justify-center p-2 text-brand-dark hover:text-brand bg-transparent border-none cursor-pointer" aria-label="Корзина">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="Main_Content" data-label="Главный контент" class="flex flex-col items-center flex-1 w-full px-10 py-12">
+      
+      <!-- Quiz Section -->
+      <section id="Quiz_Section" data-label="Блок квиза" class="flex flex-col gap-10 p-12 max-w-[1000px] w-full bg-blue-500/5 border border-blue-200/30 rounded-xl">
+        
+        <div id="Quiz_Header" data-label="Заголовок квиза" class="flex flex-col items-center text-center gap-4">
+          <h1 class="text-4xl font-bold text-brand-dark">Какой зеленый друг вам подойдет?</h1>
+          <p class="text-xl text-brand-muted">Ответьте на 3 простых вопроса, и мы подберем идеальное растение для вашего дома и образа жизни.</p>
+        </div>
+
+        <div id="Quiz_Progress" data-label="Прогресс бар" class="flex flex-col w-full gap-2">
+          <div class="flex flex-row justify-between w-full">
+            <span class="text-sm font-medium text-brand-dark">Вопрос 1 из 3</span>
+            <span class="text-sm font-medium text-brand-muted">33%</span>
+          </div>
+          <div class="flex flex-row w-full h-2 bg-brand-gray rounded-full overflow-hidden">
+            <div class="flex w-1/3 h-full bg-brand"></div>
+          </div>
+        </div>
+
+        <div id="Quiz_Question_Block" data-label="Блок вопроса" class="flex flex-col gap-8 w-full">
+          <h2 class="text-2xl font-semibold text-brand-dark text-center">Сколько естественного света в вашей комнате?</h2>
+          
+          <div id="Quiz_Options_Grid" data-label="Варианты ответов" class="flex flex-row gap-6 w-full">
+            
+            <button type="button" id="Option_1" data-label="Вариант 1" class="flex flex-col items-center gap-4 flex-1 p-6 bg-white border-2 border-brand-light rounded-xl hover:border-brand hover:bg-brand/5 transition-colors cursor-pointer text-left">
+              <div class="flex items-center justify-center w-16 h-16 bg-brand-light text-brand-dark rounded-full">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              </div>
+              <div class="flex flex-col items-center text-center gap-2">
+                <span class="text-lg font-semibold text-brand-dark">Много солнца</span>
+                <span class="text-sm text-brand-muted">Южные окна, прямые лучи большую часть дня</span>
+              </div>
+            </button>
+
+            <button type="button" id="Option_2" data-label="Вариант 2" class="flex flex-col items-center gap-4 flex-1 p-6 bg-white border-2 border-brand rounded-xl bg-brand/5 transition-colors cursor-pointer text-left">
+              <div class="flex items-center justify-center w-16 h-16 bg-brand text-white rounded-full">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M20 12h2"/><path d="m17.66 17.66 1.41 1.41"/><path d="M12 20v2"/><path d="m6.34 17.66-1.41 1.41"/><path d="M2 12h2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M8 12a4 4 0 0 0 8 0"/></svg>
+              </div>
+              <div class="flex flex-col items-center text-center gap-2">
+                <span class="text-lg font-semibold text-brand-dark">Рассеянный свет</span>
+                <span class="text-sm text-brand-muted">Восточные или западные окна, светло, но без пекла</span>
+              </div>
+            </button>
+
+            <button type="button" id="Option_3" data-label="Вариант 3" class="flex flex-col items-center gap-4 flex-1 p-6 bg-white border-2 border-brand-light rounded-xl hover:border-brand hover:bg-brand/5 transition-colors cursor-pointer text-left">
+              <div class="flex items-center justify-center w-16 h-16 bg-brand-light text-brand-dark rounded-full">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              </div>
+              <div class="flex flex-col items-center text-center gap-2">
+                <span class="text-lg font-semibold text-brand-dark">Мало света</span>
+                <span class="text-sm text-brand-muted">Северные окна или место в глубине комнаты</span>
+              </div>
+            </button>
+
+          </div>
+        </div>
+
+        <div id="Quiz_Navigation" data-label="Навигация квиза" class="flex flex-row justify-between w-full pt-8 border-t border-brand-gray">
+          <button type="button" class="flex flex-row items-center justify-center px-6 py-3 bg-white border border-brand-gray text-brand-dark font-medium rounded-lg hover:bg-brand-gray/20 transition-colors">
+            Назад
+          </button>
+          <button type="button" class="flex flex-row items-center justify-center px-8 py-3 bg-brand text-white font-medium rounded-lg hover:bg-brand-dark transition-colors">
+            Следующий вопрос
+          </button>
+        </div>
+
+      </section>
+      
+    </main>
+
+    <!-- Footer -->
+    <footer id="Footer" data-label="Подвал сайта (Footer)" class="flex flex-col gap-10 px-10 py-12 bg-purple-500/10 border-t border-purple-200/30 w-full shrink-0">
+      <div id="Footer_Top" data-label="Верхняя часть подвала" class="flex flex-row justify-between w-full">
+        <div id="Footer_Brand_Info" data-label="Бренд и описание" class="flex flex-col gap-4 w-[300px]">
+          <div class="flex flex-row items-center gap-3">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#003300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            <span class="text-2xl font-bold text-brand-dark">EcoFlora</span>
+          </div>
+          <p class="text-base text-brand-muted">Мы заботимся о том, чтобы каждое растение нашло свой дом и радовало вас каждый день.</p>
+        </div>
+        <div id="Footer_Nav_Columns" data-label="Колонки навигации подвала" class="flex flex-row gap-16">
+          <div id="Footer_Col_1" data-label="Колонка 1" class="flex flex-col gap-5">
+            <h3 class="text-lg font-semibold text-brand-dark">Покупателям</h3>
+            <div class="flex flex-col gap-3">
+              <a href="catalog.html" class="text-base text-brand-muted hover:text-brand">Каталог</a>
+              <a href="payment.html" class="text-base text-brand-muted hover:text-brand">Оплата и доставка</a>
+            </div>
+          </div>
+          <div id="Footer_Col_2" data-label="Колонка 2" class="flex flex-col gap-5">
+            <h3 class="text-lg font-semibold text-brand-dark">Помощь</h3>
+            <div class="flex flex-col gap-3">
+              <a href="contact-faq.html" class="text-base text-brand-muted hover:text-brand">Контакты</a>
+              <a href="contact-faq.html" class="text-base text-brand-muted hover:text-brand">Частые вопросы</a>
+              <a href="care-guides.html" class="text-base text-brand-muted hover:text-brand">Памятки по уходу</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="Footer_Bottom" data-label="Нижняя часть подвала" class="flex flex-row justify-between items-center pt-8 border-t border-purple-200/50">
+        <span class="text-sm text-brand-muted">© 2026 EcoFlora. Все права защищены.</span>
+        <div class="flex flex-row gap-6">
+          <a href="privacy.html" class="text-sm text-brand-muted hover:text-brand">Политика конфиденциальности</a>
+          <a href="cookies.html" class="text-sm text-brand-muted hover:text-brand">Файлы cookie</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script defer src="assets/site.js"></script>
+</body>
+</html>
+<!-- 
+  Структура специально оптимизирована для импорта в Figma через html.to.design
+  • Все ключевые блоки имеют id и data-label
+  • Использован flex + gap вместо margin
+  • Desktop 1920px
+  • Header и Footer идентичны на всех страницах
+-->
