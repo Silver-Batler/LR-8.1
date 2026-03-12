@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>catalog.html</loc></url>
+  <url><loc>product.html</loc></url>
+  <url><loc>cart.html</loc></url>
+  <url><loc>checkout.html</loc></url>
+  <url><loc>payment.html</loc></url>
+  <url><loc>success.html</loc></url>
+  <url><loc>care-guides.html</loc></url>
+  <url><loc>contact-faq.html</loc></url>
+  <url><loc>plant-quiz.html</loc></url>
+  <url><loc>account-profile.html</loc></url>
+  <url><loc>account-my-plants.html</loc></url>
+  <url><loc>privacy.html</loc></url>
+  <url><loc>cookies.html</loc></url>
+  <url><loc>404.html</loc></url>
+</urlset>
+
